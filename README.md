@@ -1,4 +1,4 @@
-# 🎮 SQL Case Study: PixelPlay Gaming Café
+# 🎮 SQL Case Study: PixelPlay Gaming Cafe
 
 ## 📌 Project Overview
 PixelPlay is a Gaming Café where customers book gaming stations, purchase snacks, and play games.
